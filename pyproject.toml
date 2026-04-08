@@ -1,0 +1,13 @@
+[project]
+name = "limit-order-book"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asciinema>=2.4.0",
+    "requests>=2.33.1",
+    "rich>=14.3.3",
+    "sortedcontainers>=2.4.0",
+    "websockets>=16.0",
+]
