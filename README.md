@@ -8,9 +8,8 @@ Streams live depth updates via WebSocket, maintains a sorted book with O(log n) 
 
 ## Screenshot
 
-```
-![Demo](images/demo.png)
-```
+
+![demo](images/demo.png)
 
 ---
 
